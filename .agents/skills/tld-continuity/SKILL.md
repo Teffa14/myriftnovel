@@ -42,3 +42,6 @@ Resolve the live master register and apply every governing protocol cumulatively
 Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
 
 Apply AD-0018. Track material sealed-product purchases/consumption, meaningful pulls with printing/condition, inventory/ownership/custody, trades, lending deadlines, cleared cash, fees, cost basis and deck revisions. Distinguish quotations/valuations from realized income and retain unknowns; approve only source-linked actual events.
+
+## AD-0020 — Randomized sealed and organized play
+Mandatory reference: 06_COMPETITIVE_ENGINE/BOOSTER_AND_TOURNAMENT_PROTOCOL.md. Apply stage-relevant product model, immutable draw, event/OPL, sideboard, judge-case and private-state gates; preserve cumulative coverage and distinguish planned from delivered events.

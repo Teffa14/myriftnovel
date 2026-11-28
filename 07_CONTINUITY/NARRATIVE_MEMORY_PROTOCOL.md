@@ -40,3 +40,6 @@ Apply AD-0018 to approved hobby and market actions. Track product consumption, m
 
 ## AD-0018-A01 — Collection sidecar
 Retrieve and validate the current private collection ledger alongside the authoritative private archive before production; maintain individual holdings, ownership/custody, append-only economic and card-state transitions, deck-version feasibility, reservations and reader disclosures per 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md. At approval merge source-linked deltas and save/read back the updated ledger before public status promotion. Never infer ownership from play or invent missing holdings. Current pointer is 08_CHAPTERS/PRODUCTION_STATUS.json.
+
+## AD-0020 — Product and tournament event ledger
+Apply 06_COMPETITIVE_ENGINE/BOOSTER_AND_TOURNAMENT_PROTOCOL.md. Preserve private seed commitments, immutable pack IDs, ordered pulls and economic/physical lot transitions; match-specific registered deck and sideboard versions, OPL, judge case and result consequences. Merge approved facts only; model assumptions, hypothetical rulings and unplayed scenarios remain provisional.

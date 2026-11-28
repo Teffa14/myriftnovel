@@ -29,3 +29,6 @@ Mandatory autonomous production v3: read 06_COMPETITIVE_ENGINE/AUTONOMOUS_PRODUC
 Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
 
 Apply AD-0018 product/economy and deck-mastery gates. Verify dated product availability and feasible pulls, prices or explicitly fictional quotes, card identities and exact effective rules for named interactions. When Azir uses Sand Soldiers, Weaponmaster or equipment, prove the actual attachment/transfer/zone transitions, costs, timing, carrier choices, opponent counterplay and scoring at L1/L2 as applicable. Distinguish legend and printed effects from ordinary equip actions; no inferred legality from previous chapter use. Narrow unsupported claims. Keep G3-global separate.
+
+## AD-0020 — Sealed, tournament, sideboard and judge evidence
+Mandatory reference: 06_COMPETITIVE_ENGINE/BOOSTER_AND_TOURNAMENT_PROTOCOL.md. Verify effective product/format/event/OPL sources, freeze and validate randomized draws, verify sideboard states and any adjudication at declared G3-scene scope. Preserve private state and exact evidence; no automatic penalties, unsupported resets or event-policy generalization.

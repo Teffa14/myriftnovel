@@ -469,6 +469,13 @@
       "evidence_locator": null
     },
     {
+      "path": "06_COMPETITIVE_ENGINE/BOOSTER_AND_TOURNAMENT_PROTOCOL.md",
+      "state": null,
+      "reason": null,
+      "source_sha": null,
+      "evidence_locator": null
+    },
+    {
       "path": "06_COMPETITIVE_ENGINE/EVIDENCE/GRAVITY_FIELD_SOURCE_RECONCILIATION.md",
       "state": null,
       "reason": null,
@@ -833,6 +840,12 @@
     },
     {
       "id": "AD-0019",
+      "state": null,
+      "reason": null,
+      "evidence_locator": null
+    },
+    {
+      "id": "AD-0020",
       "state": null,
       "reason": null,
       "evidence_locator": null

@@ -45,3 +45,6 @@ Resolve the live master register and apply every governing protocol cumulatively
 Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
 
 Apply AD-0018. Verify story-date product availability, plausible pack contents and any stated odds, dated prices/quotes, exact card printing/effective wording and legal formats. For Azir, explicitly verify Weaponmaster, equipment attachment and movement, applicable Energy/Power/rune state, legal carriers, timing and consequences under scoped G3. Do not extrapolate C20 evidence to later scenes.
+
+## AD-0020 — Randomized sealed and organized play
+Mandatory reference: 06_COMPETITIVE_ENGINE/BOOSTER_AND_TOURNAMENT_PROTOCOL.md. Apply stage-relevant product model, immutable draw, event/OPL, sideboard, judge-case and private-state gates; preserve cumulative coverage and distinguish planned from delivered events.

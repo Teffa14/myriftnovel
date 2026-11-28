@@ -15,3 +15,6 @@ Resolve the registered private pilot from production status. Its filled planning
 
 ## AD-0019 — Causal narrative master rule
 Resolve 05_PLOT_ARCHITECTURE/CAUSAL_NARRATIVE_PROTOCOL.md and the registered directive in the private coverage ledger. Require a scene/beat/chapter/thread/arc causal review where applicable, with evidence of changed states, justified independent juxtaposition or deferred links; chronology-only material transitions require repair before acceptance. Keep the exact-version evidence private, and apply all existing gates.
+
+## AD-0020 — Conditional evidence gates
+Apply 06_COMPETITIVE_ENGINE/BOOSTER_AND_TOURNAMENT_PROTOCOL.md at preflight, review and closeout for every triggered sealed, tournament, sideboard or judge interaction. Record actual source/model and state evidence or justified blocked/not_triggered status. No blanket promotion of old candidate coverage.
