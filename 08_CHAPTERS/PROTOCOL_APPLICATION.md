@@ -9,3 +9,6 @@ Maintain the index, skill dependencies and blank coverage template in the same c
 Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
 
 AD-0018 is included in the cumulative protocol registry and blank coverage template. Apply its arc-level delivery review and conditional per-chapter product, economy, collection, side-play and archetype-mastery checks. Register actual private evidence or justified non-triggered/blocked status; no waiver of earlier mandates.
+
+## A02 V5 intake
+Resolve the registered private pilot from production status. Its filled planning matrix records prior dispositions, including unresolved items; it is not a blanket waiver or a completed CH21 preflight. Create a fresh exact-version chapter-specific coverage record; preserve approved archive and collection pointers and record any unresolved dependencies before drafting.
