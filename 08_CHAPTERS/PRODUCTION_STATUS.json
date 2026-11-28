@@ -65,20 +65,20 @@
     "archive_requirement": "supplement-aware migration and regression checks executed; archived alongside unchanged CH0001 V4.1",
     "publication": "not published"
   },
-  "authoritative_private_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip",
+  "authoritative_private_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v27.zip",
   "private_archive_integrity_verified": true,
   "continuity": {
-    "records": 1634,
-    "events": 215,
-    "approved_records": 1634,
-    "open_issue_groups": 28,
+    "records": 1666,
+    "events": 222,
+    "approved_records": 1666,
+    "open_issue_groups": 29,
     "structural_validation": "Persistent Library readback PASS; scoped same-agent review",
-    "private_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip"
+    "private_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v27.zip"
   },
   "archive_checks": {
-    "passed": 87,
+    "passed": 45,
     "failed": 0,
-    "scope": "87 local scoped closeout controls; persistent readback byte equality, SHA-256, CRC, manifest, 26 units, continuity, four Future Guard regressions, deterministic replay and collection validator (331 structural, 5 negative, 3 buildability controls). Full cumulative body audit and independent reader evidence not certified."
+    "scope": "45 local scoped closeout controls; persistent readback byte equality, SHA-256, CRC, manifest, 27 units, continuity, four Future Guard regressions and collection validator (335 structural, 5 negative, 3 buildability controls). Full cumulative source-body review, external detector, independent readership and match replay not certified."
   },
   "chapter_03": {
     "status": "author_approved_and_distilled",
@@ -1067,26 +1067,26 @@
     "next_gate": "Closed for approved supplement registration; dedicated arc readiness and protocol review before new drafting."
   },
   "collection_ledger": {
-    "status": "approved_CH21_successor_persisted_verified_historical_baseline_partial",
-    "locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v2.zip",
-    "sha256": "e31b33e9f71a40dfd21a5e281caf4aa9a60c15529f46f8d1bbbebeb97b927f5a",
-    "base_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip",
-    "base_archive_sha256": "60b86c0c3e087645736d46fb7191501be7ebfc1d4dc4d29468e5a898bac2705f",
-    "as_of_unit": "CH0021",
+    "status": "approved_CH22_successor_persisted_verified_historical_baseline_partial",
+    "locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v3.zip",
+    "sha256": "a7f9e08040166574542363f9e969dfca9e8678086fced07c2a8294a777e840d9",
+    "base_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v27.zip",
+    "base_archive_sha256": "d6a29a1a3df9d2d4553ac6e1f8f7758ca1a7d7b660d4b88db2c8b711e1f858d5",
+    "as_of_unit": "CH0022",
     "profiles": 17,
     "minimum_owned_lots": 34,
     "access_observations": 38,
     "selected_transaction_records": 11,
     "partial_or_planned_deck_versions": 13,
     "closed_loans": 1,
-    "approved_manuscripts_keyword_scanned": 26,
-    "structural_assertions": 331,
+    "approved_manuscripts_keyword_scanned": 27,
+    "structural_assertions": 335,
     "negative_controls": 5,
     "synthetic_availability_controls": 3,
     "exact_full_inventories_certified": false,
     "exact_full_decklists_certified": false,
     "required_for_next_preflight": true,
-    "scope": "Approved incremental sealed acquisitions and updated economic/collection evidence. Prior historical baseline remains partial; physical token excluded from deck buildability. Dated full deck legality and historical reconciliation remain separate."
+    "scope": "Approved location and classification updates; one collection page initiated; no new acquisitions, transfers or cash observations. Prior historical baseline remains partial. Full deck legality and actual competitive replay separate."
   },
   "arc_02": {
     "version": "V5",
@@ -1161,5 +1161,49 @@
     },
     "publication": "not published by this work",
     "next_gate": "Complete applicable cumulative protocol review and CH22 preflight before drafting. Full production release not certified."
+  },
+  "chapter_22": {
+    "status": "author_approved_and_distilled_scoped",
+    "number": 22,
+    "internal_id": "CH0022",
+    "unit_type": "main",
+    "revision": "V3",
+    "title": "The Other Binder",
+    "approved_source_sha256": "9069178297da924c7996e2cae5d993d0b612ad641e604944b813e11a98afcb7c",
+    "registered_sha256": "9da959ca01d0faaef75e43f6b50637fe214dae69193c0690a9b5845f8562f91b",
+    "words_excluding_headings": 2064,
+    "lpm_words": 2063,
+    "paragraphs": 44,
+    "scenes": 3,
+    "retired_resources": 23,
+    "abstract_usage_records": 17,
+    "variant_candidates": 0,
+    "lexical_fingerprints": 2057,
+    "competitive_scope": "L0 hypothetical discussion; printed mechanics cross-checked, no played match",
+    "private_archive_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v27.zip",
+    "archive_sha256": "d6a29a1a3df9d2d4553ac6e1f8f7758ca1a7d7b660d4b88db2c8b711e1f858d5",
+    "collection_ledger_locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v3.zip",
+    "collection_ledger_sha256": "a7f9e08040166574542363f9e969dfca9e8678086fced07c2a8294a777e840d9",
+    "private_archive_integrity_verified": true,
+    "archive_storage": "Persistent Library byte-identical readback verified",
+    "checks": {
+      "passed": 45,
+      "failed": 0,
+      "scope": "45 local scoped closeout controls; persistent readback byte equality, SHA-256, CRC, manifest, 27 units, continuity, four Future Guard regressions and collection validator (335 structural, 5 negative, 3 buildability controls). Full cumulative source-body review, external detector, independent readership and match replay not certified."
+    },
+    "approval": "Author explicitly approved exact V3 for distillation and closeout; source preserved; reversible archive formatting only.",
+    "protocol_coverage": {
+      "protocols": {
+        "applied": 12,
+        "blocked": 86
+      },
+      "directives": {
+        "applied": 5,
+        "blocked": 21
+      },
+      "scope": "Partial scoped closeout. No assertion of full cumulative protocol certification."
+    },
+    "publication": "not published by this work",
+    "next_gate": "Complete applicable cumulative protocol review and CH23 preflight before drafting. Full production release not certified."
   }
 }
