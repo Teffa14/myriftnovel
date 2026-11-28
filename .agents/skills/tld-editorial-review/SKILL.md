@@ -54,3 +54,7 @@ Resolve the live master register and apply every governing protocol cumulatively
 Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
 
 Apply AD-0018. Review actual six-domain delivery, product/transaction evidence, deck identity and legal technical claims, pacing, character agency, variation and persistent consequences. At rolling and arc reviews distinguish delivered events from plans/mentions; document missed domains and earliest feasible alternative.
+
+## AD-0019 — Causal narrative master rule
+- 05_PLOT_ARCHITECTURE/CAUSAL_NARRATIVE_PROTOCOL.md
+Apply the rule throughout the skill's relevant stages. Audit meaningful beat/scene/chapter/arc links as complication, consequence, decision, discovery, contrast or other supported relation. Record evidence and repair chronology-only major beats; preserve independent lives and quiet rewards. Do not force connective wording, repetitive patterns, artificial conflict or retroactive revision. Closeout records abstract causal functions and unresolved downstream dependencies only after explicit approval.

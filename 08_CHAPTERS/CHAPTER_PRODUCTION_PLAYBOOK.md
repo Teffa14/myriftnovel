@@ -145,3 +145,6 @@ Use 02_STYLE_BIBLE/LITERARY_CRAFT_PROTOCOL.md at preflight, composition, editori
 Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
 
 Apply AD-0018 before each main chapter and supplement. Record applicable TE IDs, independent participant motives, story date and feasible resources, product/price evidence, card/collection/loan deltas, actual economic consequences and G3-scene scope where relevant. Audit prior arc coverage rather than forcing every activity into every chapter. Deliver on-page experiences, not just mentions; preserve approval and private archive gates.
+
+## AD-0019 — Causal architecture preflight and acceptance
+Read 05_PLOT_ARCHITECTURE/CAUSAL_NARRATIVE_PROTOCOL.md before planning. Build a private beat-dependency map with motives, prior triggers, changed state and downstream consequence or justified juxtaposition. Test the major transitions, then draft without verbalizing the diagram. Review actual exact-version passages before acceptance; repair chronology-only major links, preserve quiet rewards, independent lives and legitimate deferred connections. At approved closeout retain abstract causal functions and continuity deltas; no retroactive edits, formulaic structure or waived gates.

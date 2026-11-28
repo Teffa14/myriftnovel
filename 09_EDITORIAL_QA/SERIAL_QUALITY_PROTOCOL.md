@@ -79,3 +79,6 @@ Use 05_PLOT_ARCHITECTURE/INDEPENDENT_LIFE_ARCHITECTURE.md. Check whether indepen
 Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
 
 Apply AD-0018 in addition to the existing quality criteria. At rolling four-chapter and 20-chapter reviews compare planned versus delivered TCG experiences across six domains with actual private passage evidence, agency, variety, economy and card-object consistency, and archetype-specific legal decisions. Record justified omissions and earliest feasible opportunity. A mention, financial estimate, off-page pull or unsupported technical claim does not certify delivery. No invented reader feedback or obligatory scene quotas per chapter.
+
+## AD-0019 — Causal narrative review
+Apply 05_PLOT_ARCHITECTURE/CAUSAL_NARRATIVE_PROTOCOL.md to every candidate, supplement and rolling arc. Check each substantial beat and chapter handoff for an evidence-linked complication, consequence, discovery, decision, changed condition or meaningful independent-thread contrast. Record supported, weak, deferred or chronology-only with rationale, locators and downstream effect. Resolve material chronology-only defects before editorial acceptance. Do not equate causality with constant conflict, connective-word frequency, mandatory twists, or interruption of quiet pleasures. Preserve established continuity and author-approved prose.

@@ -34,3 +34,6 @@ Antes de producir cada capítulo, lee y aplica 08_CHAPTERS/CHAPTER_PRODUCTION_PL
 
 ## AD-0017 — Ejecución acumulativa
 Aplicar 02_STYLE_BIBLE/LITERARY_CRAFT_PROTOCOL.md y 01_RESEARCH/REFERENCE_LIBRARY/LITERARY_CRAFT_REFERENCES.md junto con todos los protocolos y directivas vigentes. Registra la cobertura real, dependencias, aplicabilidad y bloqueos; no reemplaces un mandato anterior ni omitas un control por incorporar recursos literarios. Ejecuta la composición y revisión privadas de LCI dentro del flujo existente y conserva el cierre, aprobación, originalidad y archivo.
+
+## AD-0019 — Regla maestra de causalidad narrativa
+Aplica 05_PLOT_ARCHITECTURE/CAUSAL_NARRATIVE_PROTOCOL.md: la historia nunca debe construirse como X, luego Y, luego Z; los movimientos narrativos sustanciales deben responder a X PERO Y, POR LO TANTO Z; X POR LO TANTO Z, PERO Y; u otra relación causal, de consecuencia o contraste justificada. Comprueba motivación, cambio de estado y efecto posterior por escena, capítulo, hilo y arco. No escribas conectores mecánicos ni impongas conflicto artificial. Conserva vidas independientes, placer cotidiano, los protocolos acumulativos y el canon aprobado. Repara toda transición mayor basada únicamente en cronología antes de la aceptación; registra evidencia privada y limitaciones.

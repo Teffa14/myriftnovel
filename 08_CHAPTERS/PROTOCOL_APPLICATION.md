@@ -12,3 +12,6 @@ AD-0018 is included in the cumulative protocol registry and blank coverage templ
 
 ## A02 V5 intake
 Resolve the registered private pilot from production status. Its filled planning matrix records prior dispositions, including unresolved items; it is not a blanket waiver or a completed CH21 preflight. Create a fresh exact-version chapter-specific coverage record; preserve approved archive and collection pointers and record any unresolved dependencies before drafting.
+
+## AD-0019 — Causal narrative master rule
+Resolve 05_PLOT_ARCHITECTURE/CAUSAL_NARRATIVE_PROTOCOL.md and the registered directive in the private coverage ledger. Require a scene/beat/chapter/thread/arc causal review where applicable, with evidence of changed states, justified independent juxtaposition or deferred links; chronology-only material transitions require repair before acceptance. Keep the exact-version evidence private, and apply all existing gates.
