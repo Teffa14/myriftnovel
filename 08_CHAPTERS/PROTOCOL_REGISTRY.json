@@ -321,6 +321,10 @@
     {
       "id": "AD-0018",
       "source": "05_PLOT_ARCHITECTURE/AUTHOR_DIRECTIVES.md"
+    },
+    {
+      "id": "AD-0018-A01",
+      "source": "05_PLOT_ARCHITECTURE/AUTHOR_DIRECTIVES.md"
     }
   ],
   "status_authorities": [
@@ -349,6 +353,12 @@
       "id": "AD-0017",
       "locator": "/The Last Draw - Private Archive/TLD_PRIVATE_LITERARY_WORKSHOP_v1.md",
       "sha256": "3cfe6a3ae320bdd683662d68180b3c5b0262dbd71f1d1efdefa98fe45c8cb7a7"
+    },
+    {
+      "id": "AD-0018-A01",
+      "locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v1.zip",
+      "sha256": "86cb7a8262a00dc8412be27a9fe8e7863082ef5d005454b537302886272a16e5",
+      "role": "initial collection ledger; current authoritative successor resolved via production status"
     }
   ]
 }

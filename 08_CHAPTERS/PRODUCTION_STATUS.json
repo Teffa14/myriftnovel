@@ -1065,5 +1065,27 @@
     "literary_review": "Prior subjective editorial assessment retained privately; no independent reader evidence.",
     "publication": "not published by this work",
     "next_gate": "Closed for approved supplement registration; dedicated arc readiness and protocol review before new drafting."
+  },
+  "collection_ledger": {
+    "status": "partial_source_derived_baseline_persisted_verified",
+    "locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v1.zip",
+    "sha256": "86cb7a8262a00dc8412be27a9fe8e7863082ef5d005454b537302886272a16e5",
+    "base_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v25.zip",
+    "base_archive_sha256": "f88f644e2983aa4cf166598a4e394e316fb0da2e38e712eab26df20062bfb951",
+    "as_of_unit": "CH0020.1",
+    "profiles": 17,
+    "minimum_owned_lots": 6,
+    "access_observations": 38,
+    "selected_transaction_records": 8,
+    "partial_or_planned_deck_versions": 13,
+    "closed_loans": 1,
+    "approved_manuscripts_keyword_scanned": 25,
+    "structural_assertions": 244,
+    "negative_controls": 5,
+    "synthetic_availability_controls": 3,
+    "exact_full_inventories_certified": false,
+    "exact_full_decklists_certified": false,
+    "required_for_next_preflight": true,
+    "scope": "Verified exact private persistent readback, source-link and custody checks. Partial reconstruction, no new story facts. Resolve unknown inventories via prospective author-approved baselines; no inferred ownership."
   }
 }
