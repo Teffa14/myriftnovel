@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "chapter_01": {
     "status": "author_approved_and_distilled",
     "revision": "V4.1",
@@ -65,20 +65,20 @@
     "archive_requirement": "supplement-aware migration and regression checks executed; archived alongside unchanged CH0001 V4.1",
     "publication": "not published"
   },
-  "authoritative_private_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v25.zip",
+  "authoritative_private_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip",
   "private_archive_integrity_verified": true,
   "continuity": {
-    "records": 1576,
-    "events": 208,
-    "approved_records": 1576,
-    "open_issue_groups": 27,
-    "structural_validation": "Fresh persistent Library readback PASS; scoped same-agent review",
-    "private_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v25.zip"
+    "records": 1634,
+    "events": 215,
+    "approved_records": 1634,
+    "open_issue_groups": 28,
+    "structural_validation": "Persistent Library readback PASS; scoped same-agent review",
+    "private_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip"
   },
   "archive_checks": {
-    "passed": 39,
+    "passed": 87,
     "failed": 0,
-    "scope": "39 local closeout checks passed; exact persistent Library readback separately verified by byte comparison, SHA-256, ZIP CRC, safe unique paths, manifest (25 units), continuity and four Future Guard regressions. L0; scoped protocol review, no exhaustive body audit, external JS detector or independent reader certification."
+    "scope": "87 local scoped closeout controls; persistent readback byte equality, SHA-256, CRC, manifest, 26 units, continuity, four Future Guard regressions, deterministic replay and collection validator (331 structural, 5 negative, 3 buildability controls). Full cumulative body audit and independent reader evidence not certified."
   },
   "chapter_03": {
     "status": "author_approved_and_distilled",
@@ -1067,26 +1067,26 @@
     "next_gate": "Closed for approved supplement registration; dedicated arc readiness and protocol review before new drafting."
   },
   "collection_ledger": {
-    "status": "partial_source_derived_baseline_persisted_verified",
-    "locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v1.zip",
-    "sha256": "86cb7a8262a00dc8412be27a9fe8e7863082ef5d005454b537302886272a16e5",
-    "base_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v25.zip",
-    "base_archive_sha256": "f88f644e2983aa4cf166598a4e394e316fb0da2e38e712eab26df20062bfb951",
-    "as_of_unit": "CH0020.1",
+    "status": "approved_CH21_successor_persisted_verified_historical_baseline_partial",
+    "locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v2.zip",
+    "sha256": "e31b33e9f71a40dfd21a5e281caf4aa9a60c15529f46f8d1bbbebeb97b927f5a",
+    "base_archive": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip",
+    "base_archive_sha256": "60b86c0c3e087645736d46fb7191501be7ebfc1d4dc4d29468e5a898bac2705f",
+    "as_of_unit": "CH0021",
     "profiles": 17,
-    "minimum_owned_lots": 6,
+    "minimum_owned_lots": 34,
     "access_observations": 38,
-    "selected_transaction_records": 8,
+    "selected_transaction_records": 11,
     "partial_or_planned_deck_versions": 13,
     "closed_loans": 1,
-    "approved_manuscripts_keyword_scanned": 25,
-    "structural_assertions": 244,
+    "approved_manuscripts_keyword_scanned": 26,
+    "structural_assertions": 331,
     "negative_controls": 5,
     "synthetic_availability_controls": 3,
     "exact_full_inventories_certified": false,
     "exact_full_decklists_certified": false,
     "required_for_next_preflight": true,
-    "scope": "Verified exact private persistent readback, source-link and custody checks. Partial reconstruction, no new story facts. Resolve unknown inventories via prospective author-approved baselines; no inferred ownership."
+    "scope": "Approved incremental sealed acquisitions and updated economic/collection evidence. Prior historical baseline remains partial; physical token excluded from deck buildability. Dated full deck legality and historical reconciliation remain separate."
   },
   "arc_02": {
     "version": "V5",
@@ -1115,5 +1115,51 @@
       }
     },
     "scope": "Working plan authorized for implementation; candidate holdings, transactions, balances, exact dated legality and match outcomes remain conditional. No new approved prose or occurred events; no full protocol certification. Chapter 21 requires scoped preflight."
+  },
+  "chapter_21": {
+    "status": "author_approved_and_distilled_scoped",
+    "number": 21,
+    "internal_id": "CH0021",
+    "unit_type": "main",
+    "revision": "V3",
+    "title": "One Each",
+    "approved_source_sha256": "30528b013ad57e9d3a956c430ff25c33f09af8c292c922e5fe3de1319bbf9a02",
+    "registered_sha256": "1de5ba7c27ebc53bc33062350fa28d6792f3b177b5cb2ecef4fdfec476748db2",
+    "words_excluding_headings": 1956,
+    "lpm_words": 1953,
+    "paragraphs": 62,
+    "scenes": 3,
+    "retired_resources": 27,
+    "abstract_usage_records": 18,
+    "variant_candidates": 0,
+    "lexical_fingerprints": 1949,
+    "competitive_scope": "L0 sealed acquisition; no match",
+    "private_archive_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip",
+    "archive_sha256": "60b86c0c3e087645736d46fb7191501be7ebfc1d4dc4d29468e5a898bac2705f",
+    "collection_ledger_locator": "/The Last Draw - Private Archive/TLD_PRIVATE_COLLECTION_LEDGER_v2.zip",
+    "collection_ledger_sha256": "e31b33e9f71a40dfd21a5e281caf4aa9a60c15529f46f8d1bbbebeb97b927f5a",
+    "private_archive_integrity_verified": true,
+    "archive_storage": "Persistent Library byte-identical readback verified",
+    "checks": {
+      "passed": 87,
+      "failed": 0,
+      "scope": "87 local scoped closeout controls; persistent readback byte equality, SHA-256, CRC, manifest, 26 units, continuity, four Future Guard regressions, deterministic replay and collection validator (331 structural, 5 negative, 3 buildability controls). Full cumulative body audit and independent reader evidence not certified."
+    },
+    "approval": "Author explicitly approved exact V3 for distillation and closeout; source preserved; reversible archive formatting only.",
+    "protocol_coverage": {
+      "protocols": {
+        "applied": 10,
+        "not_triggered": 13,
+        "blocked": 75
+      },
+      "directives": {
+        "applied": 4,
+        "not_triggered": 4,
+        "blocked": 18
+      },
+      "scope": "Partial scoped closeout. No assertion of full protocol certification."
+    },
+    "publication": "not published by this work",
+    "next_gate": "Complete applicable cumulative protocol review and CH22 preflight before drafting. Full production release not certified."
   }
 }

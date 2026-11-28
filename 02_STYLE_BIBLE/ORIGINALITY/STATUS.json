@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "approved_chapters_registered": 20,
-  "retired_resources_registered": 776,
-  "manuscript_audits": 25,
+  "approved_chapters_registered": 21,
+  "retired_resources_registered": 803,
+  "manuscript_audits": 26,
   "reference_library": {
     "works": 4,
     "candidate_entries": 190,
@@ -15,12 +15,12 @@
     "passed": 5,
     "scope": "local lexical checker smoke tests; no production chapters"
   },
-  "private_archive": "Authoritative v25 persisted in private Library; exact bytes and SHA-256 readback verified",
+  "private_archive": "Authoritative v26 persisted in private Library; exact bytes and SHA-256 readback verified",
   "semantic_detector": "editorial review required; no automated semantic validation claimed",
   "thresholds": "provisional",
-  "archive_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v25.zip",
-  "usage_records": 418,
-  "lexical_fingerprints_registered": 51905,
+  "archive_locator": "/The Last Draw - Private Archive/THE_LAST_DRAW_PRIVATE_ARCHIVE_v26.zip",
+  "usage_records": 436,
+  "lexical_fingerprints_registered": 53854,
   "chapter_1": {
     "revision": "V4.1",
     "literary_approval": "explicit author approval 2026-11-25",
@@ -44,7 +44,7 @@
     "scope": "14 archive/distillation checks and 4 future guard smoke tests in Python; not competitive replay or reader study"
   },
   "approved_supplements_registered": 5,
-  "approved_units_registered": 25,
+  "approved_units_registered": 26,
   "chapter_1_1": {
     "revision": "V4",
     "words": 2186,
@@ -548,5 +548,25 @@
     "passed": 39,
     "failed": 0,
     "scope": "39 local closeout checks passed; exact persistent Library readback separately verified by byte comparison, SHA-256, ZIP CRC, safe unique paths, manifest (25 units), continuity and four Future Guard regressions. L0; scoped protocol review, no exhaustive body audit, external JS detector or independent reader certification."
+  },
+  "chapter_21": {
+    "revision": "V3",
+    "words": 1956,
+    "lpm_words": 1953,
+    "paragraphs": 62,
+    "scenes": 3,
+    "distinctive_retired_spans": 27,
+    "usage_records": 18,
+    "abstract_variants": 0,
+    "lexical_fingerprints": 1949,
+    "prior_exact_8gram_matches": 0,
+    "retired_span_matches": 0,
+    "g3": "L0 sealed acquisition; no match",
+    "g6": "Author-approved, distilled, persisted and verified at scoped closeout; cumulative protocol review incomplete"
+  },
+  "chapter_21_registration_checks": {
+    "passed": 87,
+    "failed": 0,
+    "scope": "87 local scoped closeout controls; persistent readback byte equality, SHA-256, CRC, manifest, 26 units, continuity, four Future Guard regressions, deterministic replay and collection validator (331 structural, 5 negative, 3 buildability controls). Full cumulative body audit and independent reader evidence not certified."
   }
 }
