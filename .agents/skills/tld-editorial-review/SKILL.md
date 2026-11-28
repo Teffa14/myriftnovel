@@ -49,3 +49,8 @@ AD-0017: apply 02_STYLE_BIBLE/LITERARY_CRAFT_PROTOCOL.md; record exact private p
 - 01_RESEARCH/REFERENCE_LIBRARY/LITERARY_CRAFT_REFERENCES.md
 
 Resolve the live master register and apply every governing protocol cumulatively. Record private exact-version evidence, conditional applicability and real blockers; preserve approval, canon, scope and rights gates.
+
+## AD-0018 — TCG ecosystem
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018. Review actual six-domain delivery, product/transaction evidence, deck identity and legal technical claims, pacing, character agency, variation and persistent consequences. At rolling and arc reviews distinguish delivered events from plans/mentions; document missed domains and earliest feasible alternative.

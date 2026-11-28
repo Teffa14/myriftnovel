@@ -99,3 +99,8 @@ Navigation only, not exhaustive semantic distillation. Read source-local evidenc
 - 01_RESEARCH/REFERENCE_LIBRARY/works/YGO/INDEX.md
 
 Private application: source ID/path, exact locator, coverage, abstract function, provisional/verified status, constraints, counterexample, overlap, prior usage, exact candidate evidence and approval state. Follow NDM and the coverage ledger; no private passages in Git.
+
+## AD-0018 — TCG ecosystem integration
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+AD-0018 adds TE01–36 as original prospective narrative functions for sealed products, collecting, personal economy, store/market operations, side experiences and archetype mastery. Use 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md for selection and evidence constraints; cross-reference source-local AZI, FTG, NLM, NLD, MSC economic agency and community research without conflating narrative functions with verified mechanics or novel certified techniques.

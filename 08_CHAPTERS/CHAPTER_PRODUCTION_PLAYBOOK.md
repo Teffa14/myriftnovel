@@ -140,3 +140,8 @@ Consult 05_PLOT_ARCHITECTURE/INDEPENDENT_LIFE_ARCHITECTURE.md and its arc overla
 
 ## AD-0017 — Literary experience and cumulative protocol application
 Use 02_STYLE_BIBLE/LITERARY_CRAFT_PROTOCOL.md at preflight, composition, editorial review and approved closeout. Keep a private coverage ledger for every governing protocol (applied / conditional not triggered with reason / blocked with consequence). All prior mandates and gates remain in force. Identify experiential purpose and focal attention, select LRF operations as appropriate, compare meaningful alternative treatments for weak or pivotal unapproved passages, retain protected state, and rerun exact-version checks. Record concrete editorial evidence rather than technique counts; use NDM retirement and usage registration only after approval.
+
+## AD-0018 — TCG ecosystem integration
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018 before each main chapter and supplement. Record applicable TE IDs, independent participant motives, story date and feasible resources, product/price evidence, card/collection/loan deltas, actual economic consequences and G3-scene scope where relevant. Audit prior arc coverage rather than forcing every activity into every chapter. Deliver on-page experiences, not just mentions; preserve approval and private archive gates.

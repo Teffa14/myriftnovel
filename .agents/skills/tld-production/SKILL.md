@@ -46,3 +46,8 @@ AD-0017: load 02_STYLE_BIBLE/LITERARY_CRAFT_PROTOCOL.md and current author direc
 - 01_RESEARCH/REFERENCE_LIBRARY/LITERARY_CRAFT_REFERENCES.md
 
 Resolve the live master register and apply every governing protocol cumulatively. Record private exact-version evidence, conditional applicability and real blockers; preserve approval, canon, scope and rights gates.
+
+## AD-0018 — TCG ecosystem
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018 during arc planning, preflight, drafting, editorial review and closeout; distinguish actual on-page hobby/economic experiences from mentions and technical lessons. For A02 revise the private pilot before drafting CH21. Preserve existing archive, independent-life, approval and rights gates.

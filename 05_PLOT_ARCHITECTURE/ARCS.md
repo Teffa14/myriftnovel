@@ -35,3 +35,8 @@ AD-0014-A01: CH15–19 form a continuous causal approach to the CH20 Grand Final
 
 ## AD-0016 — Independent life deployment
 Apply the 25-arc overlay in [INDEPENDENT_LIFE_ARCHITECTURE.md](INDEPENDENT_LIFE_ARCHITECTURE.md). Each arc should give actual opportunities for independent human lives, with anticipated and delivered occasions, visible changes and credible elapsed time. Keep the original competitive functions and exact 500-chapter endpoint. Preserve A01 finale; use detailed private candidate plan only when available and after continuity review. No compulsory dates, scene quotas or future outcomes.
+
+## AD-0018 — TCG ecosystem integration
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018 across A02–A25, alongside the existing arc functions and independent-life overlay. Beginning A02, plan and deliver substantive booster openings/pulls, collecting, trading, market/store economics, side experiences and recurring archetype-specific mastery. A02's private pilot must be revised before CH21 preflight to accommodate those experiences and distinct Azir/Weaponmaster decisions without removing its existing material, relational or sustainable-practice objectives. Track planned versus delivered coverage and justified omissions at each arc close. No specific purchase, pull, match outcome or future plot is established by this requirement.

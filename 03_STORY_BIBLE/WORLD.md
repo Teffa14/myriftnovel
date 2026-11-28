@@ -19,3 +19,6 @@ Community texture mandate (2026-11-25): consult 01_RESEARCH/COMMUNITY/COMMUNITY_
 
 ## AD-0016 — Living city and independent calendars
 Consult 05_PLOT_ARCHITECTURE/INDEPENDENT_LIFE_ARCHITECTURE.md. Build recurring places, independent social circles, family and professional commitments and ordinary life transitions outside the competitive circuit. Use actual story dates and plausible elapsed time, separately from release cadence and format changes. Verify consequential real-world geography, costs and other concrete facts; fictional places must be distinguished from actual businesses. Do not invent future expansions or game rules. No new established geography or biography from this update.
+
+## AD-0018 — TCG ecosystem and material reality
+Consult 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md. Treat sealed products, singles, collections, loans, event formats, secondary markets and shop operations as distinct systems with dated evidence and persistent private object/cash state. A listing or market valuation is not realized income; a booster is entertainment with uncertain contents/value. Verify product availability, card identity and legal mechanics at story date; clearly label fictional local quotes and events.

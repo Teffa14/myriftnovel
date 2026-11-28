@@ -40,3 +40,8 @@ Private competitive_replay.json (even for L1 conditional evidence), sources_used
 - 08_CHAPTERS/PROTOCOL_COVERAGE_TEMPLATE.json
 
 Resolve the live master register and apply every governing protocol cumulatively. Record private exact-version evidence, conditional applicability and real blockers; preserve approval, canon, scope and rights gates.
+
+## AD-0018 — TCG ecosystem
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018. Verify story-date product availability, plausible pack contents and any stated odds, dated prices/quotes, exact card printing/effective wording and legal formats. For Azir, explicitly verify Weaponmaster, equipment attachment and movement, applicable Energy/Power/rune state, legal carriers, timing and consequences under scoped G3. Do not extrapolate C20 evidence to later scenes.

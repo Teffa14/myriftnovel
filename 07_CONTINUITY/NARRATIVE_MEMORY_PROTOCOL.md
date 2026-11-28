@@ -32,3 +32,8 @@ A structural test pass proves only the tested invariants; it does not certify se
 
 ## AD-0009 — Private chronology versus manuscript time
 Maintain all required precise chronological data, ranges, timezones, dependencies and unknowns in the private records and verify them as before. Narrative disclosure is selective under ../02_STYLE_BIBLE/STYLE.md. An omitted clock reading in prose is not a missing continuity record; a private timestamp is not necessarily information known by the POV or required by readers. When editing temporal markers, preserve underlying event order and verified constraints. Never invent precision for an unknown event.
+
+## AD-0018 — TCG ecosystem integration
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018 to approved hobby and market actions. Track product consumption, meaningful card pulls, printing/finish/condition and quantity, ownership/custody, acquisitions/dispositions, trade consideration, borrowing/return commitments, deck versions and cash movements with private source locators. Distinguish inventory valuation, quoted price, pending payment and realized net income. Preserve unknowns, household boundaries and the separate author-directed financial milestone. Merge only approved actual events, not forecast prices or anticipated purchases.

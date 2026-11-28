@@ -43,3 +43,6 @@ Sideboard should feel like a recognizable place with a community that has its ow
 
 ## AD-0016 — From lived moments to independent life trajectories
 Apply INDEPENDENT_LIFE_ARCHITECTURE.md in addition to the four SL categories. Ordinary pleasures remain intrinsically valuable. A sustained life trajectory may span multiple main chapters with no match; give readers anticipated and fulfilled personal occasions and visible changes outside competition. Maintain independent motives, actual elapsed time and prior private mandates. Avoid repeated preparation, mandatory catastrophe or treating every social experience as foreshadowing.
+
+## AD-0018 — TCG IS A LIFE
+Apply 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md as the detailed expansion of SL-T01–07. Plan and review six-domain hobby, economy and archetype-mastery delivery at arc and rolling four-chapter level. Actual booster reveals, collection growth, trading, side experiences and deck-specific play must recur in main chapters; preserve independent life and realistic finances. No retroactive canon.

@@ -95,3 +95,5 @@ Binding author instruction, 2026-11-27: incorporate literary craft research into
 
 ## Operational coverage
 Use 08_CHAPTERS/PROTOCOL_REGISTRY.json and 08_CHAPTERS/PROTOCOL_COVERAGE_TEMPLATE.json for all directives and amendments. AD-0017 private workshop restored at /The Last Draw - Private Archive/TLD_PRIVATE_LITERARY_WORKSHOP_v1.md, SHA-256 3cfe6a3ae320bdd683662d68180b3c5b0262dbd71f1d1efdefa98fe45c8cb7a7; exact copy verified, exercises remain noncanon.
+
+## AD-0018 — TCG as a lived hobby, economy and craft. Consult 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md. Binding author direction, 2026-11-28: recurring on-page booster openings and genuine pulls, collecting and trading, market and store economics, side experiences and deck-specific mastery (including Azir's Sand Soldier/Weaponmaster/equipment decisions) are essential to the novel, not optional background. Apply in main chapters beginning A02, not only supplements; preserve ordinary life, prior directives, the first-earnings milestone, dates and approved canon. Specific purchases, cards, prices, outcomes and events remain provisional until verified and author-approved.

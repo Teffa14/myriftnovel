@@ -47,3 +47,8 @@ AD-0017: apply 02_STYLE_BIBLE/LITERARY_CRAFT_PROTOCOL.md inside LPM to expand li
 - 01_RESEARCH/REFERENCE_LIBRARY/LITERARY_CRAFT_REFERENCES.md
 
 Resolve the live master register and apply every governing protocol cumulatively. Record private exact-version evidence, conditional applicability and real blockers; preserve approval, canon, scope and rights gates.
+
+## AD-0018 — TCG ecosystem
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018. Render meaningful pulls and reactions, handling/sorting/trading, store routines, market encounters, casual formats and character-specific deck mastery in lived scenes. Keep pleasure, independent motives and uncertainty; avoid tutorials, invented prices or repeated opening choreography.

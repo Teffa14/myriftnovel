@@ -294,14 +294,14 @@
       "evidence_locator": null
     },
     {
-      "path": "02_STYLE_BIBLE/ORIGINALITY/repetition_check.py",
+      "path": "02_STYLE_BIBLE/ORIGINALITY/STATUS.json",
       "state": null,
       "reason": null,
       "source_sha": null,
       "evidence_locator": null
     },
     {
-      "path": "02_STYLE_BIBLE/ORIGINALITY/STATUS.json",
+      "path": "02_STYLE_BIBLE/ORIGINALITY/repetition_check.py",
       "state": null,
       "reason": null,
       "source_sha": null,
@@ -441,7 +441,7 @@
       "evidence_locator": null
     },
     {
-      "path": "06_COMPETITIVE_ENGINE/autonomous_evidence.js",
+      "path": "05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md",
       "state": null,
       "reason": null,
       "source_sha": null,
@@ -512,6 +512,13 @@
     },
     {
       "path": "06_COMPETITIVE_ENGINE/SIMULATION.md",
+      "state": null,
+      "reason": null,
+      "source_sha": null,
+      "evidence_locator": null
+    },
+    {
+      "path": "06_COMPETITIVE_ENGINE/autonomous_evidence.js",
       "state": null,
       "reason": null,
       "source_sha": null,
@@ -801,6 +808,12 @@
     },
     {
       "id": "AD-0017",
+      "state": null,
+      "reason": null,
+      "evidence_locator": null
+    },
+    {
+      "id": "AD-0018",
       "state": null,
       "reason": null,
       "evidence_locator": null

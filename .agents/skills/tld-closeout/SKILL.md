@@ -35,3 +35,8 @@ Exact revision/hash, private archive locator, actual checks and scoped limitatio
 - 01_RESEARCH/REFERENCE_LIBRARY/LITERARY_CRAFT_REFERENCES.md
 
 Resolve the live master register and apply every governing protocol cumulatively. Record private exact-version evidence, conditional applicability and real blockers; preserve approval, canon, scope and rights gates.
+
+## AD-0018 — TCG ecosystem
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018. Distill approved hobby/economic scenes and deck-specific choices into private usage and retirement ledgers; merge approved product, ownership, balance, trade, loan, deck, knowledge and memory deltas with evidence and unknowns. Verify transactions, continuity and G3-scene scope; preserve prior canon and all existing acceptance gates.

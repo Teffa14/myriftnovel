@@ -60,3 +60,8 @@ AD-0014-A01: plan CH15–19 as a continuous causal approach to CH20 Grand Finale
 - 01_RESEARCH/REFERENCE_LIBRARY/LITERARY_CRAFT_REFERENCES.md
 
 Resolve the live master register and apply every governing protocol cumulatively. Record private exact-version evidence, conditional applicability and real blockers; preserve approval, canon, scope and rights gates.
+
+## AD-0018 — TCG ecosystem
+Mandatory reference: 05_PLOT_ARCHITECTURE/TCG_ECOSYSTEM_PROTOCOL.md
+
+Apply AD-0018. Map the six TE domains across the arc, select relevant TE IDs or justified omissions, date and budget experiences, plan visible booster reveals, side play, collection/trade, market and store decisions, and archetype-specific mastery. Record incoming and outgoing state; avoid turning every pack into a financial rescue. Technical claims require G3-scene evidence before locking.
